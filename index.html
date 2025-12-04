@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="WDC" />
+    <meta property="og:url" content="https://10toma10.github.io/wdc/" />
+    <meta
+      property="og:description"
+      content="Web Design Conference（WDC）は、最新のWebデザインのトレンドやワーキングスタイルを紹介するイベントを開催。お気軽にご参加ください。"
+    />
+    <meta
+      property="og:image"
+      content="https://10toma10.github.io/wdc/img/ogp.png"
+    />
+    <title>WDC</title>
+    <link rel="icon" href="favicon.ico" />
+
+    <!-- font awesome -->
+    <link
+      href="https://use.fontawesome.com/releases/v5.6.1/css/all.css"
+      rel="stylesheet"
+    />
+
+    <!-- font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- css -->
+    <link rel="stylesheet" href="css/destyle.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <h1 class="header_ttl"><a href="#">WDC</a></h1>
+
+      <nav class="header_nav">
+        <ul class="header_nav-list">
+          <li class="header_list-item"><a href="#">about</a></li>
+          <li class="header_list-item"><a href="#">speaker</a></li>
+          <li class="header_list-item"><a href="#">session</a></li>
+        </ul>
+      </nav>
+
+      <svg
+        class="header_svg"
+        width="32"
+        height="32"
+        viewBox="0 0 32 32"
+        fill="none"
+        xmlns="http://www.w3.org/2000/svg"
+        id="MenuIcon"
+      >
+        <svg id="OpenIcon">
+          <rect x="4" y="8" width="24" height="3" fill="#d136d1" />
+          <rect x="4" y="15" width="24" height="3" fill="#d136d1" />
+          <rect x="4" y="22" width="24" height="3" fill="#d136d1" />
+        </svg>
+        <svg style="display: none" id="CloseIcon">
+          <rect
+            x="8.67"
+            y="6.67"
+            width="24"
+            height="3"
+            transform="rotate(45 8.67 6.67)"
+            fill="#d136d1"
+          />
+          <rect
+            x="6.67"
+            y="23.67"
+            width="24"
+            height="3"
+            transform="rotate(-45 6.67 23.67)"
+            fill="#d136d1"
+          />
+        </svg>
+      </svg>
+    </header>
+
+    <main>
+      <div class="mv">
+        <div class="mv_container">
+          <p class="mv_txt">Web Design Conference vol.24</p>
+          <p class="mv_txt--big">work<br />revolution</p>
+          <p class="mv_date">2030.05.30</p>
+          <a href="#" class="mv_btn btn">お申し込み</a>
+          <div class="mv_left">
+            <p class="mv_name">
+              ショーン・デイビット・ジュニア<span class="mv_name--mini"
+                >氏</span
+              >
+            </p>
+            <br />
+            <p class="mv_job">Webデザイナー</p>
+          </div>
+        </div>
+      </div>
+
+      <section class="about">
+        <div class="sec_container">
+          <h2 class="sec_ttl">
+            about<span class="sec_ttl-sub">イベントについて</span>
+          </h2>
+
+          <div class="about_box">
+            <div class="about_img">
+              <img src="images/about.png" alt="" />
+            </div>
+
+            <div class="about_item">
+              <h3 class="about_item-ttl">
+                <span class="about_item-ttl-sub">テーマ</span>定時で帰る
+              </h3>
+              <p class="about_txt">
+                残業は心と体に良くないです。世界最速で定時に帰る男、ショーン・デイビット・ジュニア氏が定時で帰るためのスペシャルな技を紹介！
+                さぁ、Let's go home now!
+              </p>
+              <table class="about_table">
+                <tr class="about_tr">
+                  <th class="about_th">日時</th>
+                  <td class="about_td">
+                    2030年5月30日（土）<br class="br-sp" />13:00-翌朝13:00
+                  </td>
+                </tr>
+                <tr class="about_tr">
+                  <th class="about_th">会場</th>
+                  <td class="about_td">オンライン</td>
+                </tr>
+                <tr class="about_tr">
+                  <th class="about_th">定員</th>
+                  <td class="about_td">3名</td>
+                </tr>
+                <tr class="about_tr">
+                  <th class="about_th">参加費</th>
+                  <td class="about_td">無料</td>
+                </tr>
+              </table>
+
+              <a href="#" class="about_btn btn">お申し込み</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="speaker">
+        <div class="sec_container">
+          <h2 class="sec_ttl">
+            speaker<span class="sec_ttl-sub">スピーカー</span>
+          </h2>
+
+          <div class="speaker_contents">
+            <div class="speaker_box">
+              <div class="speaker_item">
+                <p class="speaker_name">
+                  Shawn David Jr
+                  <span class="speaker_name-jp"
+                    >ショーン・デイビット・ジュニア</span
+                  >
+                </p>
+                <p class="speaker_txt">
+                  株式会社スタート代表取締役。Webデザイナー。<br />
+                  定時になると仕事用の脳と身体機能が停止し自動的に帰路につく男。ショーン氏のその姿は人間と言うよりもさながらアンドロイドのようである。<br />
+                  ショーン氏は著書『会社ではアンドロイドになれ』の中でこう語っている。<br />
+                  「会社における仕事において、我々は自分を機械、そうアンドロイドと思い込むべきだ。定時になれば自動で仕事用の機能は停止されるのだ。決められた時間に、設定されたタスクのみを行う、それがアンドロイドの役目だろう？そして、それは会社で働く我々人間の権利でもある」<br />
+                  アンドロイドのように働くべきと語るショーン氏の考え方はディストピア思想と揶揄されるが、本イベントでは氏の考え方をたっぷりと味わいたい。
+                </p>
+              </div>
+              <div class="speaker_item-img">
+                <img src="images/speaker01.png" alt="" />
+              </div>
+            </div>
+            <div class="speaker_box">
+              <div class="speaker_item">
+                <p class="speaker_name">
+                  Mihoko Tennis
+                  <span class="speaker_name-jp">ミホコ・テニース</span>
+                </p>
+                <p class="speaker_txt">
+                  会社員兼プロテニスプレイヤー。WTOランキング63,984位。<br />
+                  会社員をしながらプロテニスプレイヤーとしても生計を立てているミホコ氏。平日は仕事で忙しい中、一体どのようにテニスの練習時間を捻出しているのか？会社にもテニスラケットを持ち込むというミホコ氏のワーキングスタイルに迫る。
+                </p>
+              </div>
+              <div class="speaker_item-img">
+                <img src="images/speaker02.png" alt="" />
+              </div>
+            </div>
+            <div class="speaker_box">
+              <div class="speaker_item">
+                <p class="speaker_name">
+                  Jecica Pannacotta
+                  <span class="speaker_name-jp">ジェシカ・パンナコッタ</span>
+                </p>
+                <p class="speaker_txt">
+                  フリーランスのエンジニア。<br />
+                  「絶対に自宅でフルリモートで働く」という徹底したモットーに基づき、約7年間外出をしていない。インターネットを信仰しており、リアルやオフラインよりもオンラインを最重要視するライフスタイルを実践している。「外に出たら負け」が口グセのジェシカ氏の『超ネット仕事術』は必聴。
+                </p>
+              </div>
+              <div class="speaker_item-img">
+                <img src="images/speaker03.png" alt="" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="session">
+        <div class="sec_container">
+          <h2 class="sec_ttl">
+            session<span class="sec_ttl-sub">セッション</span>
+          </h2>
+
+          <table class="session_table">
+            <tbody>
+              <tr class="session_tr">
+                <th class="session_table-time">13:00-14:00</th>
+                <td class="session_table-box">
+                  <h3 class="session_table-ttl">
+                    ライトニングトーク：定時に帰る、それはアンドロイドになること
+                  </h3>
+                  <p class="session_table-txt">
+                    スピーカー：ショーン・デイビット・ジュニア<br />
+                    人間らしくあろうとすること、それが残業を生むのだ。さぁ！アンドロイドになるのだ！
+                  </p>
+                </td>
+              </tr>
+              <tr class="session_tr">
+                <th class="session_table-time">14:00-18:00</th>
+                <td class="session_table-box">
+                  <h3 class="session_table-ttl">
+                    ショーンのとっておきの定時に帰る方法
+                  </h3>
+                  <p class="session_table-txt">
+                    スピーカー：ショーン・デイビット・ジュニア<br />
+                    アンドロイド的定時に帰る方法を紹介。ワタシ、テイジデカエリマス。
+                  </p>
+                </td>
+              </tr>
+              <tr class="session_tr">
+                <th class="session_table-time">18:00-24:00</th>
+                <td class="session_table-box">
+                  <h3 class="session_table-ttl">公私混同仕事術</h3>
+                  <p class="session_table-txt">
+                    スピーカー：ミホコ・テニース<br />
+                    私は会社にもテニスラケットを持ち込む。そう、もういっそのこと仕事と趣味の境界線を消しましょう。
+                  </p>
+                </td>
+              </tr>
+              <tr class="session_tr">
+                <th class="session_table-time">24:00-13:00</th>
+                <td class="session_table-box">
+                  <h3 class="session_table-ttl">超ネット仕事術</h3>
+                  <p class="session_table-txt">
+                    スピーカー：ジェシカ・パンナコッタ<br />
+                    ７年間一度も外出せずに仕事をする方法を紹介。自宅大好きっ！
+                  </p>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="registor">
+        <div class="sec_container">
+          <h2 class="sec_ttl">
+            registor<span class="sec_ttl-sub">お申し込み</span>
+          </h2>
+
+          <div class="registor_box">
+            <form method="post" action="mail.php">
+              <table class="registor_table">
+                <tr class="registor_tr">
+                  <th>ご職業<span class="registor_required">必須</span></th>
+                  <td class="registor_td">
+                    <label class="registor_label">
+                      <input
+                        class="registor_radio"
+                        type="radio"
+                        name="job"
+                        value="会社員"
+                        checked
+                      />
+                      会社員
+                    </label>
+                    <label class="registor_label">
+                      <input
+                        class="registor_radio"
+                        type="radio"
+                        name="job"
+                        value="個人事業主"
+                      />
+                      個人事業主
+                    </label>
+                    <label class="registor_label">
+                      <input
+                        class="registor_radio"
+                        type="radio"
+                        name="job"
+                        value="求職中"
+                      />
+                      求職中
+                    </label>
+                    <label class="registor_label">
+                      <input
+                        class="registor_radio"
+                        type="radio"
+                        name="job"
+                        value="その他"
+                      />
+                      その他
+                    </label>
+                  </td>
+                </tr>
+                <tr class="registor_tr">
+                  <th>お名前<span class="registor_required">必須</span></th>
+                  <td class="registor_td">
+                    <input
+                      type="text"
+                      class="registor_input--300"
+                      name="お名前"
+                    />
+                  </td>
+                </tr>
+                <tr class="registor_tr">
+                  <th>
+                    メールアドレス<span class="registor_required">必須</span>
+                  </th>
+                  <td class="registor_td">
+                    <input
+                      type="text"
+                      class="registor_input--300"
+                      name="Email"
+                    />
+                  </td>
+                </tr>
+                <tr class="registor_tr">
+                  <th>
+                    電話番号<span class="registor_txt-mini"
+                      >（半角数字ハイフンなし）</span
+                    >
+                  </th>
+                  <td class="registor_td">
+                    <input
+                      type="text"
+                      class="registor_input--200"
+                      name="電話番号"
+                    />
+                  </td>
+                </tr>
+                <tr class="registor_tr">
+                  <th>
+                    スピーカーに質問したいこと<span class="registor_required"
+                      >必須</span
+                    >
+                  </th>
+                  <td class="registor_td">
+                    <textarea
+                      class="registor_textarea"
+                      name="スピーカーに質問したいこと"
+                      placeholder="ご自由にお書きください"
+                    ></textarea>
+                  </td>
+                </tr>
+                <tr class="registor_tr">
+                  <th>
+                    WDCをどちらでお知りになりましたか？<span
+                      class="registor_required"
+                      >必須</span
+                    >
+                  </th>
+                  <td class="registor_td">
+                    <select
+                      name="WDCをどちらでお知りになりましたか？"
+                      class="registor_select"
+                    >
+                      <option value="選択してください">選択してください</option>
+                      <option value="Google/Yahoo検索">Google/Yahoo検索</option>
+                      <option value="SNS">SNS</option>
+                      <option value="ブログ">ブログ</option>
+                      <option value="友人や知人">友人や知人</option>
+                      <option value="その他">その他</option>
+                    </select>
+                  </td>
+                </tr>
+              </table>
+              <div class="registor_btn btn">
+                <button type="submit" value="送信する">送信する</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p class="footer_copy">&copy;2030 Web Design Conference</p>
+    </footer>
+
+    <a href="#" id="page_top" class="page_top_btn">
+      <img src="images/arrow.png" alt="一番上に戻る">
+    </a>
+
+    <!-- js -->
+    <script
+      src="https://code.jquery.com/jquery-3.7.0.min.js"
+      integrity="sha256-2Pmvv0kuTBOenSvLm6bvfBSSHrUJ+3A7x6P5Ebd07/g="
+      crossorigin="anonymous"
+    ></script>
+    <script src="js/menu.js"></script>
+    <script src="js/topbtn.js"></script>
+  </body>
+</html>
